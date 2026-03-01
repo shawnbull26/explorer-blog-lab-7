@@ -1,16 +1,23 @@
+:root {
+    --primary-color: #0B0F1A;
+    --secondary-color: #111827;
+    --accent-color: #F9FAFB;
+}
+
 body {
     font-family: Helvetica, sans-serif;
-    color: #EAE8FF;
-    background: #2D3142;
+    color: var(--accent-color);
+    background: var(--primary-color);
     padding: 0 40px;
     text-align: center;
 }
 
 nav {
     margin: 40px auto 0 auto;
-    width: 250px;
+    width: auto;
     border-radius: 50px;
-    background: #212431;
+    background: var(--secondary-color);
+    color: var(--accent-color);
 }
 
 nav ul {
@@ -18,6 +25,7 @@ nav ul {
     justify-content: space-evenly;
     margin: 0;
     padding: 0;
+    text-align: center;
 }
 
 nav ul li {
@@ -28,14 +36,36 @@ nav ul li {
 nav ul li a {
     display: inline-block;
     padding: 20px;
-    color: #EAE8FF;
+    color: var(--accent-color);
     text-decoration: none;
     font-size: 1.2em;
+    width: 100%;
+}
+
+ul, ol {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    font-size: 1.2em;
+    color: var(--accent-color);
+}
+
+a:link, a:visited {
+    color: var(--accent-color);
+    text-decoration: none;
 }
 
 h1 {
-    font-size: 8em;
+    font-size: 4em;
     letter-spacing: -2px;
+}
+
+p { 
+    font-size: 1.2em;
+    line-height: 1.5em;
+    max-width: 600px;
+    margin: 20px auto;
+    width: auto;
 }
 
 h1 strong {
